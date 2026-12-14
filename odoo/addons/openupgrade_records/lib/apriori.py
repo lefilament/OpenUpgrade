@@ -37,6 +37,22 @@ renamed_modules = {
     'stock_putaway_product_form': 'stock_putaway_product_template',
     # OCA/l10n-netherlands -> OCA/account-financial-reporting
     'l10n_nl_mis_reports': 'mis_template_financial_report',
+    # ldv
+    "account_export_cegid": "lefilament_export_journal_tool",
+    "aki_account": "ldv_account",
+    "aki_buying_group": "ldv_buying_group",
+    "aki_exportation": "ldv_exportation",
+    "aki_labo": "ldv_labo",
+    "aki_mrp": "ldv_mrp",
+    "aki_partner": "ldv_partner",
+    "aki_product": "ldv_product",
+    "aki_sale": "ldv_sale",
+    "aki_sale_partner": "sale_partner_incoterm",
+    "aki_sale_stock": "ldv_sale_stock",
+    "aki_stock": "ldv_stock",
+    "ir_sequence_autoreset": "sequence_reset_period",
+    "global_discount": "sale_global_discount",
+    "web_custom": "ldv_base",
 }
 
 merged_modules = {
@@ -166,6 +182,18 @@ merged_modules = {
     'muk_dms_mail': 'dms',
     'muk_dms_thumbnails': 'dms',
     'muk_dms_view': 'dms',
+    # ldv
+    "account_lcr_deposit": "account_banking_fr_lcr",
+    "account_payment_custom": "ldv_account",
+    "mail_custom": "ldv_base",
+    "mrp_sequence": "ldv_base",
+    "product_barcode_custom": "ldv_product",
+    "partner_kanban_last": "ldv_partner",
+    "product_kanban_last": "ldv_sale",
+    "purchase_custom": "purchase_report",
+    "sale_check_double_product": "ldv_sale",
+    "sale_reporting": "ldv_sale",
+    "stock_forecast": "stock_reporting",
 }
 
 # only used here for openupgrade_records analysis:

@@ -9,6 +9,9 @@ _column_copies = {
     'res_company': [
         ('fiscalyear_last_month', None, None),
     ],
+    'account_move': [
+        ('amount', 'amount_untaxed_before_global_discounts', None),
+    ],
 }
 
 _column_renames = {
@@ -140,6 +143,8 @@ def create_account_move_new_columns(env):
             ('invoice_payment_state', 'character varying'),
             ('invoice_partner_display_name', 'character varying'),
             ('invoice_partner_bank_id', 'int4'),
+            ('amount_global_discount', 'numeric'),
+            ('amount_untaxed_before_global_discount', 'numeric'),
         ],
         'account_move_line': [
             ('tax_audit', 'character varying'),

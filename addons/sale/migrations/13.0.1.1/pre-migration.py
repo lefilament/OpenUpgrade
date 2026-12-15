@@ -24,7 +24,11 @@ _column_renames = {
 }
 
 _column_copies = {
-    "sale_order": [("date_order", None, None)],
+    "sale_order": [
+        ("date_order", None, None),
+        ("amount_untaxed", "amount_untaxed_before_global_discounts", None),
+        ("amount_total", "amount_total_before_global_discounts", None),
+    ],
 }
 
 _xmlid_renames = [
@@ -52,6 +56,15 @@ def migrate(env, version):
     openupgrade.rename_fields(env, _field_renames)
     openupgrade.rename_columns(env.cr, _column_renames)
     openupgrade.copy_columns(env.cr, _column_copies)
+
+    # pre-create columns with defaults for avoiding costly UPDATE SQLs done by ORM
+    openupgrade.add_columns(
+        env,
+        [
+            ("sale.order", "amount_global_discount", "monetary", 0.0, "sale_order"),
+        ]
+    )
+
     openupgrade.rename_xmlids(env.cr, _xmlid_renames)
     openupgrade.update_module_moved_fields(
         env.cr, "sale.order", ["campaign_id", "medium_id", "source_id"], "sale_crm", "sale"

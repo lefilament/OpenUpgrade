@@ -20,3 +20,11 @@ def delete_property_xmlids(env):
 @openupgrade.migrate()
 def migrate(env, version):
     delete_property_xmlids(env)
+    openupgrade.logged_query(
+        env.cr,
+        """
+        alter table stock_lot
+        alter column standard_price type jsonb
+        using jsonb_build_object('1', standard_price)
+        """,
+    )

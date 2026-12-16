@@ -59,6 +59,11 @@ renamed_modules = {
     "stock_picking_batch_extended_account_sale_type": "stock_picking_batch_account_sale_type",  # noqa: E501
     # OCA/web
     "web_widget_product_label_section_and_note": "web_widget_product_label_section_and_note_name_visibility",  # noqa: E501
+    # OCA/bank-payment(-alternative)
+    "account_payment_mode": "account_payment_base_oca",
+    "account_banking_pain_base": "account_payment_sepa_base",
+    "account_banking_sepa_credit_transfer": "account_payment_sepa_credit_transfer",
+    "account_payment_order": "account_payment_batch_oca",
     # OCA/...
 }
 

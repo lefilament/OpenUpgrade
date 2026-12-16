@@ -86,6 +86,7 @@ merged_modules = {
     'account_tag_menu': 'account_menu',
     'account_type_menu': 'account_menu',
     # OCA/account-invoicing
+    'account_group_invoice_line': 'account',
     'account_invoice_repair_link': 'repair',
     # OCA/account-reconcile
     'account_set_reconcilable': 'account',
@@ -185,6 +186,7 @@ merged_modules = {
     # ldv
     "account_lcr_deposit": "account_banking_fr_lcr",
     "account_payment_custom": "ldv_account",
+    "account_payment_order_custom": "ldv_account",
     "mail_custom": "ldv_base",
     "mrp_sequence": "ldv_base",
     "product_barcode_custom": "ldv_product",

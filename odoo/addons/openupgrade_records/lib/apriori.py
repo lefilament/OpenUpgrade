@@ -47,11 +47,8 @@ renamed_modules = {
     "aki_partner": "ldv_partner",
     "aki_product": "ldv_product",
     "aki_sale": "ldv_sale",
-    "aki_sale_partner": "sale_partner_incoterm",
     "aki_sale_stock": "ldv_sale_stock",
     "aki_stock": "ldv_stock",
-    "ir_sequence_autoreset": "sequence_reset_period",
-    "global_discount": "sale_global_discount",
     "web_custom": "ldv_base",
 }
 
@@ -187,15 +184,20 @@ merged_modules = {
     "account_lcr_deposit": "account_banking_fr_lcr",
     "account_payment_custom": "ldv_account",
     "account_payment_order_custom": "ldv_account",
+    "aki_sale_partner": "sale_partner_incoterm",
+    "global_discount": "sale_global_discount",
+    "ir_sequence_autoreset": "sequence_reset_period",
     "mail_custom": "ldv_base",
     "mrp_sequence": "ldv_base",
     "product_barcode_custom": "ldv_product",
     "partner_kanban_last": "ldv_partner",
     "product_kanban_last": "ldv_sale",
+    "product_promotion": "ldv_product",
     "purchase_custom": "purchase_report",
     "sale_check_double_product": "ldv_sale",
     "sale_reporting": "ldv_sale",
     "stock_forecast": "stock_reporting",
+    "stock_inventory": "ldv_product",
 }
 
 # only used here for openupgrade_records analysis:
